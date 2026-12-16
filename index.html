@@ -206,6 +206,14 @@ tbody tr:hover td{background:rgba(255,255,255,.05)}
 @media(max-width:1000px){.sidebar{display:none}.mobile-prop{display:block}.shell{padding:10px}.section2-row1{grid-template-columns:1fr}.section2-row2{grid-template-columns:1fr!important}.plat-section-grid{grid-template-columns:1fr}.gr-wide-card{grid-template-columns:1fr}.gr-chart-area{height:180px}}
 @media(max-width:820px){.podium{grid-template-columns:minmax(0,320px);align-items:stretch}.place-1,.place-2,.place-3{order:0}.podium-step{display:none}}
 @media(max-width:640px){.main{padding:16px;border-radius:18px}.page-title{font-size:24px}.kpi-row{grid-template-columns:1fr 1fr}.section2-row1{grid-template-columns:1fr}}
+/* Responsive fix: let cards and charts shrink when the window gets narrower */
+.card,.kpi,.podium-card,.hm-item{min-width:0}
+.chart-box,.donut-box,.gr-chart-area,.card div[style*="height"]{position:relative;min-width:0;width:100%}
+.plat-section-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gr-wide-card{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.chart-row.cols-1{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1250px){.chart-row.cols-3,.plat-section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chart-row.cols-3>.card:last-child,.plat-section-grid>.card:last-child{grid-column:1/-1}}
+@media(max-width:1000px){.chart-row.cols-3,.chart-row.cols-2,.plat-section-grid,.gr-wide-card{grid-template-columns:minmax(0,1fr)}.chart-row.cols-3>.card:last-child,.plat-section-grid>.card:last-child{grid-column:auto}}
 </style>
 </head>
 <body>
